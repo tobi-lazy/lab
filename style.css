@@ -1,0 +1,136 @@
+body{margin:0;font-family:'Outfit',sans-serif;color:#000;overflow-x:hidden;background:#4c4c4ca2}
+.container{max-width:100%;position:relative}
+.floating-menu{position:fixed;bottom:8%;left:50%;transform:translateX(-50%);z-index:999;display:flex;gap:6px;padding:10px 14px;background:rgba(255,255,255,.185);border-radius:9999px;box-shadow:0 8px 30px rgba(255,255,255,.548);backdrop-filter:blur(5px)}
+.menu-item{width:42px;height:42px;border-radius:50%;border:none;background:0 0;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:.25s}
+.menu-item img{width:18px;height:18px;opacity:.75}
+.menu-item:hover{background:#fff}
+.menu-item.active{background:#2e2e2e}
+.menu-item.active img{filter:invert(1);opacity:1}
+.container #chatBtn,.container #togglePomodoroBtn,.container #volumeControl{box-shadow:0 8px 20px rgba(0,0,0,.983);z-index:1000}
+.container #chatBtn{box-shadow:0 8px 20px rgba(0,0,0,.295)}
+.container .nav-button:hover{background:#000;color:#000}
+.container #fullscreenBtn{display:flex;top:16px;font-weight:500;gap:10px;border-radius:20px}
+.container #changeBgBtn img{display:flex;margin:auto}
+.player{position:fixed;bottom:10px;left:10px;background:rgba(255,255,255,0);color:#fff;padding:20px;border-radius:20px;backdrop-filter:blur(5px);width:250px;height:120px;box-shadow:0 4px 12px rgba(255,253,253,.171);text-shadow:-1px -1px 0 #000,1px -1px 0 #000,-1px 1px 0 #000,1px 1px 0 #000}
+.track-info{display:flex;justify-content:space-between;align-items:center;font-weight:600;margin-bottom:10px}
+.track-img{width:50px;height:50px;border-radius:12px}
+body.dark-mode .player{background:rgba(30,30,30,.9);color:#fff;box-shadow:0 4px 12px rgba(255,255,255,.05)}
+body.dark-mode .player button img{filter:brightness(.85)}
+body.dark-mode .player #currentTime,body.dark-mode .player #duration{color:#ccc}
+.controls{display:flex;justify-content:space-around;margin-bottom:10px}
+.progress{display:flex;align-items:center;gap:8px}
+.bar{flex:1;height:6px;background:#ccc;border-radius:5px;overflow:hidden}
+.filled{width:30%;height:100%;background:#555}
+.night-button{position:fixed;bottom:20px;right:20px;background:transparent;color:#000;border:none;padding:14px 18px;border-radius:9999px;box-shadow:0 4px 12px rgba(0,0,0,.593);cursor:pointer;font-size:14px;z-index:1000}
+.night-button:hover{background:#b9b8b8db;color:#fff}
+.footer{text-align:center;padding:10px 0;color:#fff;font-size:14px;background:transparent;width:100%;position:fixed;bottom:0;text-shadow:1px 1px 1px #000}
+.controls img{border-radius:0;background:0 0;width:20px;height:20px;cursor:pointer}
+#overlay{position:fixed;inset:0;background:rgba(0,0,0,.8);color:#fff;z-index:9999;display:flex;align-items:center;justify-content:center;text-align:center;cursor:pointer;transition:opacity .5s}
+.overlay-content{animation:f 1s ease}
+@keyframes f{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none}}
+#bg-video{position:fixed;inset:0;width:100vw;height:100vh;object-fit:cover;z-index:-1;pointer-events:none;background:#000}
+.lazy-header{position:fixed;top:24px;left:24px;display:flex;align-items:center;gap:14px;padding:10px 18px;border-radius:12px;backdrop-filter:blur(20px);font-family:Segoe UI,system-ui,sans-serif;user-select:none;font-weight:400;background:#fafafa;color:#000;box-shadow:0 8px 20px rgba(80,79,79,.719);text-shadow:1px 1px 1px #5e5e5ed7}
+.lazy-avatar{width:44px;height:44px;border-radius:50%;overflow:hidden;background:#fff;box-shadow:inset 0 0 0 2px rgba(0,0,0,.966)}
+.lazy-avatar img{width:100%;height:100%;object-fit:cover}
+.lazy-info{display:flex;flex-direction:column;line-height:1.1}
+.lazy-title{font-size:40px;font-weight:700}
+.lazy-subtitle{font-size:13px;opacity:.85}
+.sleep{display:inline-block;animation:s 2.5s ease-in-out infinite}
+@keyframes s{0%,100%{transform:none;opacity:.8}50%{transform:translateY(-4px);opacity:1}}
+.clock-timer{position:fixed;top:120px;left:30px;padding:10px 60px;border-radius:14px;color:#dffcff;border:1px solid rgba(109,109,109,.178);backdrop-filter:blur(2px);box-shadow:inset 0 0 8px rgba(248,251,252,.877),0 0 18px rgba(32,173,255,.349);text-shadow:0 0 6px rgba(255,255,255,.336),0 0 12px rgba(0,0,0,.959)}
+#clock{font-size:36px;font-weight:600;font-family:Technology,Digital-7,monospace;text-align:center;text-shadow:-1px -1px 0 #000,1px -1px 0 #000,-1px 1px 0 #000,1px 1px 0 #000}
+#date{margin-top:6px;font-size:23px;opacity:.85;font-family:Technology,Digital-7,monospace;text-shadow:-1px -1px 0 #000,1px -1px 0 #000,-1px 1px 0 #000,1px 1px 0 #000}
+.discord-link{text-decoration:none;color:inherit;display:inline-block}
+.discord-link:hover{opacity:.9;cursor:pointer}
+#fullscreenBtn{top:20px;right:100px;box-shadow:0 8px 20px rgba(0,0,0,.983);z-index:1000}#changeBgBtn{top:20px;right:160px;z-index:1000;box-shadow:0 8px 20px rgba(0,0,0,.983)}
+#chatBtn{box-shadow:0 2px 20px rgba(0,0,0,.983);z-index:1000}
+#chatBtn:hover{background:#fffdfdb2;color:#fdfcfc}
+#chat-box{display:none;position:fixed;bottom:36%;right:20px;background:rgba(255,255,255,.226);color:#000;padding:20px;border-radius:12px;z-index:999;width:200px;font-weight:600}
+#chat-box input,#chat-box textarea{width:100%;box-sizing:border-box;margin-bottom:10px;padding:8px;border-radius:6px;border:1px solid transparent;background:#ffffff67;color:#000}
+#chat-box button{width:100%;padding:10px;border:none;background:#0f0f0f7c;color:#fff;border-radius:6px;cursor:pointer;font-weight:600}
+#chat-box button:hover{background:#000}
+#chat-box.slide-in{display:block;animation:i .5s ease forwards}
+#chat-box.slide-out{animation:o .5s ease forwards}
+.section-title{margin:0 0 10px;padding-bottom:8px;border-bottom:2px solid #8f8f8f;font-size:20px;font-weight:700}
+body.dark-mode #chat-box{background:#1a1a1a;color:#fff}
+body.dark-mode #chat-box input,body.dark-mode #chat-box textarea{background:#2a2a2a;color:#fff;border:1px solid #555}
+body.dark-mode #chat-box button{background:#333;color:#fff}
+body.dark-mode #chat-box button:hover{background:#555}
+@keyframes i{from{transform:translateX(150%);opacity:0}to{transform:none;opacity:1}}
+@keyframes o{from{transform:none;opacity:1}to{transform:translateX(150%);opacity:0}}
+.menu-item img{width:26px;height:26px}
+#taskPanel{position:fixed;top:100px;right:20px;width:360px;background:rgba(255,255,255,.192);padding:15px;border-radius:12px;box-shadow:0 8px 20px rgba(0,0,0,.25);font-family:sans-serif;display:none;z-index:3000}
+#taskPanel h3{margin:0 0 10px;border-bottom:2px solid #aaa}
+#taskList{list-style:none;padding:0;margin:0}
+.task-item{display:flex;align-items:center;gap:8px;padding:6px 0;border-bottom:1px solid #ccc}
+.task-item span{flex:1;font-size:14px}
+.task-item.done span{text-decoration:line-through;opacity:.6}
+.task-item button{background:none;border:none;cursor:pointer}
+.deleteBtn{color:#000}
+.task-add{display:flex;gap:6px;margin-top:10px}
+#taskInput{flex:1;padding:6px;border-radius:6px;border:1px solid #000}
+#addTaskBtn{padding:6px 10px;border-radius:6px;border:none;cursor:pointer;font-size:16px}
+body.dark-mode #taskPanel{background:#1a1a1a;color:#f3f3f3}
+body.dark-mode .task-item{border-bottom:1px solid #444}
+body.dark-mode #taskInput{background:#2a2a2a;color:#fff;border:1px solid #555}
+.music-box{position:fixed;bottom:-100%;right:20px;width:410px;color:#fff;border-radius:12px;box-shadow:0 8px 20px rgba(0,0,0,.6);padding:20px;z-index:9999;transition:bottom .5s ease;font-family:'Outfit',sans-serif}
+.music-box.active{bottom:10px}
+.music-header{display:flex;justify-content:space-between;align-items:center;font-weight:700;margin-bottom:10px;font-size:20px}
+.input-group{display:flex;align-items:center;gap:6px;margin-bottom:15px}
+.input-group input[type=text]{flex:1;padding:6px;border-radius:6px;border:none;outline:none}
+.ambiance-group{display:flex;flex-direction:column;gap:10px}
+.ambiance-item{display:flex;justify-content:space-between;align-items:center;gap:6px}
+.ambiance-item span{flex:1}
+.ambiance-item img,#loadYoutube img{width:16px;height:16px;z-index:999}
+label{display:block;margin:10px 0 5px;font-weight:700;text-transform:uppercase;font-size:13px}
+#musicBox{background:#ffffff42;color:#000;border-radius:12px;padding:15px;box-shadow:0 5px 15px rgba(250,250,250,.404)}
+#musicBox label,#musicBox input,#musicBox button,#musicBox span{color:#000}
+#youtubeUrl{color:#000;border:1px solid #ccc;padding:6px;border-radius:6px;width:100%}
+#youtubeVolume{width:32%;margin-top:10px}
+body.dark-mode #musicBox{background:#1a1a1a;color:#fff;box-shadow:0 5px 20px rgba(255,255,255,.05)}
+body.dark-mode #musicBox label,
+body.dark-mode #musicBox span,
+body.dark-mode #musicBox button,
+body.dark-mode #musicBox input{color:#fff}
+body.dark-mode #youtubeUrl,
+body.dark-mode #musicBox input[type=text]{background:#2a2a2a;color:#fff;border-color:#555}
+body.dark-mode #musicBox input[type=range]{accent-color:#fff}
+body.dark-mode #musicBox .muteBtn img:hover{filter:brightness(1.2)}
+.pomodoro .timer-box{background:rgba(255,255,255,.315);border-radius:12px;padding:10px;box-shadow:0 5px 15px rgba(44,132,20,.1);text-align:center;min-width:320px;z-index:1000}
+.pomodoro .timer-header{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;margin-left:auto;z-index:1001;color:#000;border-bottom:2px solid #8f8f8f;font-weight:700;font-size:20px}
+.pomodoro .time-display{font-size:48px;font-weight:700;margin:20px 0;z-index:1001;color:#000}
+.pomodoro .controls{display:flex;justify-content:center;gap:10px;z-index:1001}
+.pomodoro .controls button{padding:10px 20px;font-size:16px;border:none;border-radius:8px;cursor:pointer;background:#3a3d3d;color:#fbfbfb}
+.pomodoro .controls button:hover{background:#000}
+.pomodoro .mode-tabs{display:flex;justify-content:center;align-items:center;gap:15px;margin-top:20px;z-index:1001}
+.pomodoro .mode-tabs button{background:none;border:none;font-size:14px;cursor:pointer;padding:5px 10px;border-bottom:2px solid transparent;color:#000}
+.pomodoro .mode-tabs button.active{border-bottom:2px solid #000;font-weight:700}
+#dragHandle{cursor:move;user-select:none;background:#0000}
+.pomodoro.minimized .timer-box>*:not(.timer-header):not(.time-display){display:none}
+.pomodoro.minimized .time-display{font-size:20px;padding:0 40px;margin:0;color:#000}
+.pomodoro.minimized .timer-box{padding:0 10px;min-width:auto;width:auto}
+.pomodoro .pomodoro-settings{position:absolute;right:0;top:100%;background:rgba(255,255,255,.226);border:1px solid #ccc;border-radius:10px;box-shadow:0 4px 12px rgba(0,0,0,.15);padding:15px 18px;margin-top:10px;font-size:14px;z-index:2000;width:220px;display:none}
+.pomodoro .pomodoro-settings h4{margin:0 0 12px;font-size:16px;color:#000;text-align:center}
+.pomodoro .pomodoro-settings label{display:block;margin-bottom:8px;font-weight:500;color:#222}
+.pomodoro .pomodoro-settings input{width:60px;padding:5px;border-radius:4px;border:1px solid #aaa;margin-left:6px}
+.pomodoro .pomodoro-settings button{margin-top:12px;padding:8px 0;font-size:14px;border:none;border-radius:6px;background:#515252;color:#fff;cursor:pointer;width:100%;transition:background .3s}
+.pomodoro .pomodoro-settings button:hover{background:#000}
+.settings{cursor:pointer;font-size:18px;margin-left:auto;padding-left:8px;user-select:none}
+.pomodoro{position:fixed;top:220px;left:20px;z-index:2000;border-radius:20px;opacity:0;pointer-events:none;transform:translateX(-150%);transition:all .5s ease}
+.pomodoro.visible{animation:slideInLeft .6s ease forwards;pointer-events:auto}
+.pomodoro.hidden{animation:slideOutLeft .6s ease forwards}
+@keyframes slideInLeft{from{transform:translateX(-150%);opacity:0}to{transform:translateX(0);opacity:1}}
+@keyframes slideOutLeft{from{transform:translateX(0);opacity:1}to{transform:translateX(-150%);opacity:0}}
+body.dark-mode .pomodoro .timer-box{background:#1e1e1e;color:#fff}
+body.dark-mode .pomodoro .timer-header,
+body.dark-mode .pomodoro .time-display,
+body.dark-mode .pomodoro .mode-tabs button{color:#fff}
+body.dark-mode .pomodoro .mode-tabs button.active{border-bottom:2px solid #fff}
+body.dark-mode .pomodoro .controls button{background:#333;color:#fff}
+body.dark-mode .pomodoro .controls button:hover{background:#111}
+body.dark-mode .pomodoro .pomodoro-settings{background:#2c2c2c;color:#fff;border-color:#555}
+body.dark-mode .pomodoro .pomodoro-settings input{background:#1a1a1a;color:#fff;border:1px solid #555}
+body.dark-mode .pomodoro .settings{color:#fff}
+body.dark-mode .pomodoro .pomodoro-settings h4{margin:0 0 12px;font-size:16px;color:#fffbfb;text-align:center}
+body.dark-mode .pomodoro .pomodoro-settings label{display:block;margin-bottom:8px;font-weight:500;color:#fffcfc}
+:root{--pip-font-size:80px;--pip-font-family:'Technology',monospace;--pip-text-color:#fff;--pip-line-height:80;--pip-shadow:1px 1px 4px rgba(0,0,0,.8);--pip-bg-overlay:rgba(0,0,0,.5)}
